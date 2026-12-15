@@ -5,13 +5,14 @@
   <remote name="sifat" fetch="https://github.com/sksifat-4" />
   <remote name="frost-testzone" fetch="https://github.com/frost-testzone" />
   <remote name="LineageOS" fetch="https://github.com/LineageOS/" />
-  <remote name="github" fetch="https://github.com/" />
+  <remote name="Violet-Forge" fetch="https://github.com/Violet-Forge" />
+  
 
   <!-- Device Tree -->
   <project path="device/xiaomi/violet" name="device_xiaomi_violet" remote="sifat" revision="17" />
 
   <!-- Kernel Tree -->
-  <project path="kernel/xiaomi/violet" name="snowflake_kernel_violet" remote="sifat" revision="cnb" />
+  <project path="kernel/xiaomi/violet" name="Nemesis_kernel_violet" remote="sifat" revision="cnb" />
 
   <!-- Vendor Tree -->
   <project path="vendor/xiaomi/violet" name="vendor_xiaomi_violet" remote="sifat" revision="17" />
