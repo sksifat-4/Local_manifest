@@ -8,16 +8,16 @@
   <remote name="github" fetch="https://github.com/" />
 
   <!-- Device Tree -->
-  <project path="device/xiaomi/violet" name="device_xiaomi_violet" remote="sifat" revision="crdroid" />
+  <project path="device/xiaomi/violet" name="device_xiaomi_violet" remote="sifat" revision="17" />
 
   <!-- Kernel Tree -->
-  <project path="kernel/xiaomi/violet" name="snowflake_kernel_violet" remote="sifat" revision="ksu" />
+  <project path="kernel/xiaomi/violet" name="snowflake_kernel_violet" remote="sifat" revision="cnb" />
 
   <!-- Vendor Tree -->
-  <project path="vendor/xiaomi/violet" name="vendor_xiaomi_violet" remote="sifat" revision="16.1" />
+  <project path="vendor/xiaomi/violet" name="vendor_xiaomi_violet" remote="sifat" revision="17" />
   
   <!-- Hardware -->
-  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-23.2" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-24.0" />
 
   <!-- BCR -->
   <project path="vendor/oneplus/dolby" name="vendor_oneplus_dolby" remote="frost-testzone" revision="main" />
