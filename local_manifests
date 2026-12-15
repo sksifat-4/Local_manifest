@@ -5,14 +5,13 @@
   <remote name="sifat" fetch="https://github.com/sksifat-4" />
   <remote name="frost-testzone" fetch="https://github.com/frost-testzone" />
   <remote name="LineageOS" fetch="https://github.com/LineageOS/" />
-  <remote name="Violet-Forge" fetch="https://github.com/Violet-Forge" />
+  <remote name="xiaomi-sm6150" fetch="https://github.com/xiaomi-sm6150" />
   
-
   <!-- Device Tree -->
   <project path="device/xiaomi/violet" name="device_xiaomi_violet" remote="sifat" revision="17" />
 
-  <!-- Kernel Tree -->
-  <project path="kernel/xiaomi/violet" name="Nemesis_kernel_violet" remote="sifat" revision="cnb" />
+  <!-- Miui Camera -->
+  <project path="vendor/miuicamera-violet" name="proprietary_vendor_miuicamera-violet" remote="xiaomi-sm6150" revision="seventeen" />
 
   <!-- Vendor Tree -->
   <project path="vendor/xiaomi/violet" name="vendor_xiaomi_violet" remote="sifat" revision="17" />
